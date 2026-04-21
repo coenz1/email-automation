@@ -1,0 +1,14 @@
+.env
+*.env
+logs/
+scan-data/inbox/*
+scan-data/processed/*
+scan-data/archive/*
+output/excel/*
+output/reports/*
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+plugins/token.json
+plugins/get_token.py
